@@ -246,6 +246,7 @@
                     <p class="hero-tagline">Linking AI with Blockchain through Memes and YouTube</p>
 
                     <!-- Hero Contract & Token Mint Glowing Pill -->
+                    <div class="hero-ca-chain-label">Solana Chain</div>
                     <div class="hero-ca-glow-pill">
                         <div class="hero-ca-line">
                             <div class="hero-ca-text">
@@ -280,17 +281,6 @@
                                 <span class="ticker-col-label">Market Cap</span>
                             </div>
                             <span class="ticker-col-val skeleton-loader" id="live_hero_mcap"></span>
-                        </div>
-
-                        <div class="ticker-divider"></div>
-
-                        <div class="ticker-col">
-                            <div class="ticker-label-row">
-                                <span class="ticker-col-label">24h Change</span>
-                            </div>
-                            <div class="ticker-badge-wrap">
-                                <span class="ticker-change-badge change-up skeleton-loader" id="live_hero_24h" style="min-width: 3.8rem; height: 1.4rem;"></span>
-                            </div>
                         </div>
                     </div>
 
@@ -1020,7 +1010,6 @@
             navierstokPriceInTsmx: 0.000001202, // Default fallback from PumpSwap AMM pair
             tsmxPriceInUsd: 424.40,             // Live TSMC xStock price
             solPriceInUsd: 115.90,              // Live Solana price
-            priceChange24h: 13.31,              // 24h % change
             currentSpendCurrency: 'SOL',
             livePriceFetched: false,
             liveMarketCapUsd: null
@@ -1032,8 +1021,6 @@
                 const snapshot = {
                     heroPrice: document.getElementById('live_hero_price')?.textContent,
                     heroMcap: document.getElementById('live_hero_mcap')?.textContent,
-                    hero24h: document.getElementById('live_hero_24h')?.textContent,
-                    hero24hClass: document.getElementById('live_hero_24h')?.className,
                     circSupply: document.getElementById('circulating_supply_val')?.textContent,
                     ammTokens: document.getElementById('amm_pool_tokens_val')?.textContent,
                     ammTokensSub: document.getElementById('amm_pool_tokens_sub')?.textContent,
@@ -1070,7 +1057,6 @@
 
                 updateEl('live_hero_price', data.heroPrice);
                 updateEl('live_hero_mcap', data.heroMcap);
-                updateEl('live_hero_24h', data.hero24h, true, data.hero24hClass);
                 updateEl('circulating_supply_val', data.circSupply);
                 updateEl('amm_pool_tokens_val', data.ammTokens);
                 updateEl('amm_pool_tokens_sub', data.ammTokensSub);
@@ -1210,7 +1196,6 @@
             const navierstokUsd = priceState.navierstokPriceInTsmx * priceState.tsmxPriceInUsd;
             const priceEl = document.getElementById('live_hero_price');
             const mcapEl = document.getElementById('live_hero_mcap');
-            const changeEl = document.getElementById('live_hero_24h');
 
             if (priceEl && navierstokUsd > 0) {
                 priceEl.textContent = '$' + navierstokUsd.toLocaleString(undefined, {
@@ -1234,15 +1219,6 @@
                 mcapEl.classList.add('fade-in-data');
             }
 
-            if (changeEl) {
-                const change = priceState.priceChange24h;
-                const isPositive = change >= 0;
-                const arrow = isPositive ? '▲ ' : '▼ ';
-                const sign = change > 0 ? '+' : '';
-                changeEl.textContent = arrow + sign + change.toFixed(1) + '%';
-                changeEl.className = 'ticker-change-badge ' + (isPositive ? 'change-up' : 'change-down') + ' fade-in-data';
-                changeEl.classList.remove('skeleton-loader');
-            }
             saveLiveStateSnapshot();
         }
 
@@ -1263,9 +1239,6 @@
                     }
                     if (data.marketCapUsd > 0) {
                         priceState.liveMarketCapUsd = data.marketCapUsd;
-                    }
-                    if (typeof data.priceChange24h === 'number') {
-                        priceState.priceChange24h = data.priceChange24h;
                     }
                     priceState.livePriceFetched = true;
                 }
