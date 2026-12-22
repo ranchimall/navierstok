@@ -816,6 +816,42 @@ sm-button {
   margin-bottom: 0.85rem;
 }
 
+/* Hero Contract & Token Mint Glowing Pill */
+.hero-ca-glow-pill {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  width: 100%;
+  padding: 0.65rem 1.1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 1.15rem;
+  background: var(--card-bg);
+  border: 1.5px solid var(--accent-color);
+  box-shadow: 0 0 18px var(--accent-glow);
+}
+
+.hero-ca-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.hero-ca-label {
+  font-weight: 600;
+  color: var(--accent-color);
+  white-space: nowrap;
+}
+
+.hero-ca-value {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 500;
+  color: rgba(var(--text-color), 1);
+  word-break: break-all;
+}
+
 /* High-Impact Live Ticker Card in Hero */
 .live-ticker-card {
   display: grid;
@@ -2157,6 +2193,14 @@ body[data-theme=dark] .enable-num-badge {
   }
   .hero-tagline {
     font-size: 0.95rem;
+  }
+  .hero-ca-glow-pill {
+    padding: 0.55rem 0.85rem;
+    border-radius: 1rem;
+  }
+  .hero-ca-line {
+    font-size: 0.76rem;
+    gap: 0.25rem;
   }
   .live-ticker-card {
     grid-template-columns: 1fr 1fr;
