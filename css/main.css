@@ -832,11 +832,20 @@ sm-button {
 
 .hero-ca-line {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.4rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
   font-size: 0.84rem;
   line-height: 1.45;
+}
+
+.hero-ca-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+  flex: 1;
 }
 
 .hero-ca-label {
@@ -850,6 +859,26 @@ sm-button {
   font-weight: 500;
   color: rgba(var(--text-color), 1);
   word-break: break-all;
+}
+
+.hero-ca-copy-btn {
+  flex-shrink: 0;
+  padding: 0.18rem 0.55rem;
+  border-radius: 9999px;
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  color: var(--accent-color);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hero-ca-copy-btn:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #fff;
 }
 
 /* High-Impact Live Ticker Card in Hero */
@@ -2200,7 +2229,14 @@ body[data-theme=dark] .enable-num-badge {
   }
   .hero-ca-line {
     font-size: 0.76rem;
+    gap: 0.4rem;
+  }
+  .hero-ca-text {
     gap: 0.25rem;
+  }
+  .hero-ca-copy-btn {
+    font-size: 0.65rem;
+    padding: 0.15rem 0.45rem;
   }
   .live-ticker-card {
     grid-template-columns: 1fr 1fr;
