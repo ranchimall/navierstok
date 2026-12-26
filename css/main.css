@@ -2514,3 +2514,333 @@ body[data-theme=dark] .enable-num-badge {
     align-items: flex-start;
   }
 }
+
+/* ============================================================
+   What's happening with $NAVIERSTOK Section
+   ============================================================ */
+.happening-section {
+  width: 100%;
+  margin-bottom: 2.25rem;
+}
+
+.happening-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: rgba(var(--text-color), 1);
+  margin-bottom: 1.15rem;
+}
+
+.happening-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.happening-card {
+  border-radius: 1.1rem;
+  padding: 1.6rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.happening-card:hover {
+  transform: translateY(-2px);
+}
+
+.happening-card--messenger {
+  background: #07162b;
+  border: 1.5px solid #07162b;
+  color: #f8fbff;
+  box-shadow: 0 8px 24px rgba(7, 22, 43, 0.14);
+}
+
+.happening-card--internship {
+  background: rgba(var(--surface-color), 1);
+  border: 1.5px solid #0077FE;
+  color: rgba(var(--text-color), 1);
+  box-shadow: 0 8px 24px rgba(0, 119, 254, 0.06);
+}
+
+.happening-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.happening-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: #d4f7e2;
+  color: #0d7a3e;
+  line-height: 1;
+}
+
+.happening-badge-dot {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: #0d7a3e;
+  flex-shrink: 0;
+}
+
+.happening-card-title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.happening-card--messenger .happening-card-title {
+  color: #ffffff;
+}
+
+.happening-card--internship .happening-card-title {
+  color: rgba(var(--text-color), 1);
+}
+
+.happening-card-desc {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.happening-card--messenger .happening-card-desc {
+  color: rgba(235, 245, 255, 0.78);
+}
+
+.happening-card--internship .happening-card-desc {
+  color: var(--text-color-muted);
+}
+
+.happening-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.65rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.happening-btn--messenger {
+  background: #24e0ff;
+  color: #051326;
+}
+
+.happening-btn--messenger:hover {
+  background: #4fe6ff;
+  color: #051326;
+}
+
+.happening-btn--internship {
+  background: #0077FE;
+  color: #ffffff;
+}
+
+.happening-btn--internship:hover {
+  background: #005FD1;
+  color: #ffffff;
+}
+
+/* Project log card */
+.happening-log-card {
+  background: rgba(var(--surface-color), 1);
+  border: 1px solid var(--card-border);
+  border-radius: 1.1rem;
+  padding: 1.45rem 1.75rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.happening-log-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.happening-log-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: rgba(var(--text-color), 1);
+}
+
+.happening-log-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: rgba(0, 119, 254, 0.12);
+  color: #0077FE;
+}
+
+.happening-log-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-color);
+  margin-bottom: 1.1rem;
+}
+
+.happening-log-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.happening-log-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.happening-log-id {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  flex-shrink: 0;
+}
+
+.happening-log-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: rgba(var(--text-color), 1);
+}
+
+.happening-log-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.happening-log-note {
+  font-size: 0.82rem;
+  color: var(--text-color-muted);
+}
+
+.happening-log-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.15rem;
+  border-radius: 0.65rem;
+  background: #0077FE;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.happening-log-cta:hover {
+  background: #005FD1;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Dark mode overrides */
+body[data-theme=dark] .happening-card--messenger {
+  background: #0a1a31;
+  border-color: rgba(0, 194, 255, 0.28);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+body[data-theme=dark] .happening-card--internship {
+  background: rgba(var(--surface-color), 1);
+  border-color: var(--accent-color);
+  box-shadow: 0 8px 24px rgba(0, 194, 255, 0.08);
+}
+
+body[data-theme=dark] .happening-badge {
+  background: rgba(16, 185, 129, 0.16);
+  color: #34d399;
+}
+
+body[data-theme=dark] .happening-badge-dot {
+  background: #34d399;
+}
+
+body[data-theme=dark] .happening-btn--internship {
+  background: var(--accent-color);
+  color: #051326;
+}
+
+body[data-theme=dark] .happening-btn--internship:hover {
+  background: var(--accent-hover);
+  color: #051326;
+}
+
+body[data-theme=dark] .happening-log-badge {
+  background: rgba(0, 194, 255, 0.14);
+  color: var(--accent-color);
+}
+
+body[data-theme=dark] .happening-log-cta {
+  background: var(--accent-color);
+  color: #051326;
+}
+
+body[data-theme=dark] .happening-log-cta:hover {
+  background: var(--accent-hover);
+  color: #051326;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .happening-section {
+    margin-bottom: 1.5rem;
+  }
+  .happening-heading {
+    font-size: 1.32rem;
+  }
+  .happening-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .happening-card {
+    padding: 1.35rem 1.25rem;
+    gap: 1.5rem;
+  }
+  .happening-card-title {
+    font-size: 1.3rem;
+  }
+  .happening-log-card {
+    padding: 1.2rem 1.15rem;
+  }
+  .happening-log-row {
+    gap: 0.6rem;
+  }
+  .happening-log-item {
+    gap: 0.6rem;
+  }
+  .happening-log-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .happening-log-cta {
+    width: 100%;
+  }
+}
